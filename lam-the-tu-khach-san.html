@@ -46,37 +46,61 @@
     </script>
 
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
     {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": "Thẻ từ bị mất có thể làm lại ngay không?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Cần xác định hệ thống thẻ đang dùng và quyền quản lý của cơ sở. Khách sạn hoặc nhà nghỉ nên xác nhận quyền yêu cầu cấp thẻ và vô hiệu hóa thẻ bị mất nếu hệ thống hỗ trợ."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Thẻ từ không mở được cửa thì cần kiểm tra gì?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Hãy ghi nhận đèn báo hoặc âm thanh của đầu đọc, kiểm tra xem lỗi xảy ra với một thẻ hay nhiều thẻ và báo cho người quản lý cơ sở. Không nên cố cạy cửa hoặc tháo đầu đọc."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Có xử lý được mọi loại thẻ từ không?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Không phải hệ thống nào cũng giống nhau. Khả năng hỗ trợ phụ thuộc loại thẻ, đầu đọc, phần mềm quản lý và quyền truy cập của cơ sở; cần trao đổi trước khi xác nhận phương án."
-                }
-            }
-        ]
+      "@type": "Question",
+      "name": "Thẻ từ bị mất có thể làm lại ngay không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cần xác định hệ thống thẻ đang dùng và quyền quản lý của cơ sở. Khách sạn hoặc nhà nghỉ nên xác nhận quyền yêu cầu cấp thẻ và vô hiệu hóa thẻ bị mất nếu hệ thống hỗ trợ."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Thẻ từ không mở được cửa thì cần kiểm tra gì?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hãy ghi nhận đèn báo hoặc âm thanh của đầu đọc, kiểm tra xem lỗi xảy ra với một thẻ hay nhiều thẻ và báo cho người quản lý cơ sở. Không nên cố cạy cửa hoặc tháo đầu đọc."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Có xử lý được mọi loại thẻ từ không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Không phải hệ thống nào cũng giống nhau. Khả năng hỗ trợ phụ thuộc loại thẻ, đầu đọc, phần mềm quản lý và quyền truy cập của cơ sở; cần trao đổi trước khi xác nhận phương án."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Nhiều thẻ cùng không mở được cửa thì cần kiểm tra gì?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hãy báo người quản lý cơ sở, kiểm tra xem lỗi xảy ra ở một cửa hay nhiều cửa và ghi nhận tín hiệu của đầu đọc. Nguyên nhân có thể nằm ở thẻ, đầu đọc, bộ điều khiển hoặc phần mềm quản lý."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Có thể làm thêm thẻ từ theo mẫu thẻ cũ không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Không thể kết luận chỉ dựa vào hình dạng thẻ. Cần xác định chuẩn thẻ và hệ thống quản lý; việc cấp thẻ phải do người có quyền quản trị của cơ sở yêu cầu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Khi mất thẻ khách sạn có nên khóa quyền thẻ cũ không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nếu hệ thống hỗ trợ, người quản lý nên vô hiệu hóa thẻ thất lạc và cấp thẻ mới theo quy trình nội bộ. Không chia sẻ dữ liệu phòng hoặc thông tin khách khi trao đổi hỗ trợ."
+      }
     }
-    </script>
+  ]
+}
+</script>
 </head>
 <body>
     <header class="site-header">
@@ -153,7 +177,10 @@
                 <h3>Có xử lý được mọi loại thẻ từ không?</h3>
                 <p>Không phải hệ thống nào cũng giống nhau. Khả năng hỗ trợ phụ thuộc loại thẻ, đầu đọc, phần mềm quản lý và quyền truy cập của cơ sở; cần trao đổi trước khi xác nhận phương án.</p>
             </div>
-        </section>
+        <div class="why-item"><h3>Nhiều thẻ cùng không mở được cửa thì cần kiểm tra gì?</h3><p>Hãy báo người quản lý cơ sở, kiểm tra xem lỗi xảy ra ở một cửa hay nhiều cửa và ghi nhận tín hiệu của đầu đọc. Nguyên nhân có thể nằm ở thẻ, đầu đọc, bộ điều khiển hoặc phần mềm quản lý.</p></div>
+<div class="why-item"><h3>Có thể làm thêm thẻ từ theo mẫu thẻ cũ không?</h3><p>Không thể kết luận chỉ dựa vào hình dạng thẻ. Cần xác định chuẩn thẻ và hệ thống quản lý; việc cấp thẻ phải do người có quyền quản trị của cơ sở yêu cầu.</p></div>
+<div class="why-item"><h3>Khi mất thẻ khách sạn có nên khóa quyền thẻ cũ không?</h3><p>Nếu hệ thống hỗ trợ, người quản lý nên vô hiệu hóa thẻ thất lạc và cấp thẻ mới theo quy trình nội bộ. Không chia sẻ dữ liệu phòng hoặc thông tin khách khi trao đổi hỗ trợ.</p></div>
+</section>
 
         <section class="related-areas">
             <h2>Khu vực phục vụ</h2>
